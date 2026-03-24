@@ -26,37 +26,6 @@ pip install -r requirements.txt
 ```
 
 ---
-
-## Dataset Structure
-
-```
-dataset/
-├── images/
-│   ├── 001/   ← Monarch images (55-120 .jpg/.png files)
-│   ├── 002/
-│   │   └── ...
-│   └── 010/
-├── segmentations/     ← optional but improves accuracy
-│   ├── 001/   ← binary masks (same filename as images)
-│   └── ...
-└── descriptions/
-    ├── 001.txt
-    └── ...
-```
-
-### If your data isn't organised yet, run:
-
-```bash
-python prepare_dataset.py \
-    --raw_images ./my_raw_images \
-    --raw_segs   ./my_raw_masks \
-    --out_dir    ./dataset
-```
-
-The script auto-detects species from folder names (e.g. "Monarch", "001", "monarch").
-
----
-
 ## Training
 
 ```bash
