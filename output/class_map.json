@@ -1,0 +1,26 @@
+{
+  "class_to_idx": {
+    "001": 0,
+    "002": 1,
+    "003": 2,
+    "004": 3,
+    "005": 4,
+    "006": 5,
+    "007": 6,
+    "008": 7,
+    "009": 8,
+    "010": 9
+  },
+  "idx_to_name": {
+    "0": "Monarch",
+    "1": "Zebra Longwing",
+    "2": "Crimson-patched Longwing",
+    "3": "Common Buckeye",
+    "4": "American Copper",
+    "5": "Mourning Cloak",
+    "6": "Giant Swallowtail",
+    "7": "Cabbage White",
+    "8": "Red Admiral",
+    "9": "Painted Lady"
+  }
+}
